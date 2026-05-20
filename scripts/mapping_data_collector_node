@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from mapping_data_collector.node_main import main
+
+
+if __name__ == '__main__':
+    main()

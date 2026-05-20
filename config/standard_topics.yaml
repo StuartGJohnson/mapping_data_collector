@@ -1,0 +1,13 @@
+topics:
+  - name: /tf
+    type: tf2_msgs/msg/TFMessage
+    sample_count: 1
+  - name: /tf_static
+    type: tf2_msgs/msg/TFMessage
+    sample_count: 1
+  - name: /scan
+    type: sensor_msgs/msg/LaserScan
+    sample_count: 5
+  - name: /odom
+    type: nav_msgs/msg/Odometry
+    sample_count: 1
